@@ -1,0 +1,55 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+    function isSignedIn() { return request.auth != null; }
+    function isValidId(id) { return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$'); }
+    function isTeacher() { 
+      // The teacher's email for the demo, or fetch from users collection
+      return isSignedIn() && (request.auth.token.email == 'zoetian1235813@gmail.com' || 
+        (exists(/databases/$(database)/documents/users/$(request.auth.uid)) && 
+         get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'teacher'));
+    }
+
+    match /users/{userId} {
+      function isValidUser(data) {
+        return data.size() >= 2 && data.size() <= 3 &&
+               data.email is string && data.email.size() <= 200 &&
+               data.role is string && (data.role == 'student' || data.role == 'teacher') &&
+               (!('displayName' in data) || (data.displayName is string && data.displayName.size() <= 100));
+      }
+      
+      allow get: if isSignedIn() && isValidId(userId) && (request.auth.uid == userId || isTeacher());
+      allow create: if isSignedIn() && isValidId(userId) && request.auth.uid == userId && 
+        isValidUser(incoming()) && incoming().keys().hasAll(['email', 'role']);
+      allow update: if isSignedIn() && isValidId(userId) && request.auth.uid == userId &&
+        isValidUser(incoming()) && incoming().role == existing().role;
+      allow list: if isTeacher();
+    }
+
+    match /submissions/{submissionId} {
+      function isValidSubmission(data) {
+        return data.keys().hasAll(['studentId', 'studentEmail', 'assignmentId', 'assignmentTitle', 'payload', 'createdAt']) &&
+               data.size() == 6 &&
+               data.studentId is string && data.studentId.size() <= 128 &&
+               data.studentEmail is string && data.studentEmail.size() <= 200 &&
+               data.assignmentId is string && data.assignmentId.size() <= 128 &&
+               data.assignmentTitle is string && data.assignmentTitle.size() <= 200 &&
+               data.payload is map &&
+               data.createdAt == request.time;
+      }
+      
+      allow create: if isSignedIn() && isValidId(submissionId) && 
+        incoming().studentId == request.auth.uid &&
+        isValidSubmission(incoming());
+      
+      allow get: if isSignedIn() && isValidId(submissionId) && (existing().studentId == request.auth.uid || isTeacher());
+      allow list: if isSignedIn() && (resource.data.studentId == request.auth.uid || isTeacher());
+    }
+  }
+}

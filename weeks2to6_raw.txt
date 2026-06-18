@@ -1,0 +1,830 @@
+weekId: 2,
+        title: "Week 2: The Outbreak of Revolution (1789)",
+        assignments: [
+          {
+            id: 1,
+            type: "basic",
+            title: "Timeline of 1789 Events",
+            description: (
+              <>
+                Construct an interactive chronological timeline from the
+                Estates-General meeting to the October Days using{" "}
+                <a
+                  href="https://time.graphics/"
+                  target="_blank"
+                  className="underline text-[#C44D32]"
+                >
+                  Time.Graphics
+                </a>{" "}
+                or{" "}
+                <a
+                  href="https://jsbin.com/?html,output"
+                  target="_blank"
+                  className="underline text-[#C44D32]"
+                >
+                  JSBin
+                </a>{" "}
+                to write a pure HTML/CSS timeline. For each event, write a
+                1-sentence description of its immediate political impact. Paste
+                the link into the submission box.
+              </>
+            ),
+          },
+          {
+            id: 2,
+            type: "exam",
+            title: "Source Analysis: The Storming of the Bastille",
+            description: (
+              <>
+                Using a contemporary visual source and a political pamphlet from
+                1789, answer: "Assess the value of the source for an historian
+                studying the causes of popular insurrection in July 1789." Check
+                standard examiner reports on how to evaluate provenance.
+              </>
+            ),
+            link: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-history-9489/past-papers/",
+            linkText: "Cambridge A-Level Past Papers & Mark Schemes",
+          },
+        ],
+        periods: [
+          {
+            id: 1,
+            title: "L1: The Estates-General",
+            duration: "45 min",
+            objective:
+              "Trace the political breakdown of the Estates-General into the National Assembly.",
+            slides: [
+              {
+                id: 1,
+                title: "The Cahiers de Doléances",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/6/6d/Le_Serment_du_Jeu_de_paume.jpg",
+                points: [
+                  <>
+                    Before the meeting, the King requested all estates to draw
+                    up lists of grievances (<i>cahiers</i>).
+                  </>,
+                  <>
+                    There was remarkable consensus on needing a{" "}
+                    <a
+                      href="#"
+                      className="underline decoration-2 text-[#C44D32]"
+                    >
+                      constitution
+                    </a>
+                    , frequent meetings, and personal liberties.
+                  </>,
+                  <>
+                    However, the First and Second Estates fiercely defended
+                    their{" "}
+                    <a href="#" className="font-bold">
+                      social privileges and tax exemptions
+                    </a>
+                    , sparking immediate gridlock.
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "The Tennis Court Oath",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/4/4e/Prise_de_la_Bastille.jpg",
+                points: [
+                  <>
+                    Disputes over voting 'by order' vs 'by head' led the Third
+                    Estate to boldly declare themselves the{" "}
+                    <a
+                      href="#"
+                      className="font-bold text-[#1A1A1A] bg-yellow-200 px-1"
+                    >
+                      National Assembly
+                    </a>
+                    .
+                  </>,
+                  <>
+                    Locked out of their hall, they famously met on an indoor
+                    tennis court, swearing not to disband until France had a{" "}
+                    <a href="#" className="font-bold text-[#C44D32] underline">
+                      written constitution
+                    </a>
+                    .
+                  </>,
+                  <>
+                    This was an open, revolutionary act of defiance,
+                    transferring sovereignty from the King to the Nation.
+                  </>,
+                ],
+              },
+            ],
+          },
+          {
+            id: 2,
+            title: "L2: Popular Insurrection",
+            duration: "45 min",
+            objective:
+              "Evaluate the significance of popular violence in Paris and the countryside.",
+            slides: [
+              {
+                id: 1,
+                title: "Storming of the Bastille",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/d/d4/Nuit_du_4_ao%C3%BBt_1789_par_Charles_Monnet_%281732-1808%29.jpg",
+                points: [
+                  <>
+                    Louis mobilized 20,000 royal troops around Paris, inciting
+                    panic that he planned to crush the new Assembly.
+                  </>,
+                  <>
+                    On July 14, 1789, Parisians stormed the Bastille—a symbol of
+                    royal tyranny—primarily to seize{" "}
+                    <a href="#" className="text-[#C44D32] font-black underline">
+                      gunpowder
+                    </a>{" "}
+                    for their militia.
+                  </>,
+                  <>
+                    The brutal murder of its governor signaled that the
+                    revolution would be{" "}
+                    <a
+                      href="#"
+                      className="underline decoration-2 font-bold text-[#1A1A1A]"
+                    >
+                      violent and uncontrollable
+                    </a>
+                    .
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "The Great Fear",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/6/6c/Declaration_of_the_Rights_of_Man_and_of_the_Citizen_in_1789.jpg",
+                points: [
+                  <>
+                    Paranoia over aristocratic plots sparked panic and massive
+                    rural uprisings across the French countryside.
+                  </>,
+                  <>
+                    Peasants attacked châteaux, deliberately burning feudal
+                    records (<i>terriers</i>) that bound them to their lords.
+                  </>,
+                  <>
+                    To restore order, the Assembly rushed through the{" "}
+                    <a
+                      href="#"
+                      className="bg-yellow-200 text-black px-1 font-bold"
+                    >
+                      August Decrees
+                    </a>
+                    , shockingly dismantling the feudal system overnight.
+                  </>,
+                ],
+              },
+            ],
+          },
+          {
+            id: 3,
+            title: "L3: Defining New Rights",
+            duration: "45 min",
+            objective:
+              "Analyze the foundational documents and early structural changes.",
+            slides: [
+              {
+                id: 1,
+                title: "Declaration of the Rights of Man",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/c/c5/Women%27s_March_on_Versailles01.jpg",
+                points: [
+                  <>
+                    Adopted on August 26, 1789; profoundly influenced by the
+                    American Declaration and{" "}
+                    <a
+                      href="#"
+                      className="font-semibold underline text-[#1A1A1A]"
+                    >
+                      Enlightenment thought
+                    </a>
+                    .
+                  </>,
+                  <>
+                    Asserted that "men are born and remain free and equal in
+                    rights."
+                  </>,
+                  <>
+                    Established core principles of{" "}
+                    <b>
+                      liberty, property, security, and resistance to oppression
+                    </b>
+                    .
+                  </>,
+                ],
+                teacherNote:
+                  "Point out that this document exposed a flaw: it gave expectations of equality but the constitution would later divide citizens into 'active' and 'passive'.",
+              },
+              {
+                id: 2,
+                title: "The October Days",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/0/00/Assignat_de_500_livres.jpg",
+                points: [
+                  <>
+                    Fueled by continued bread shortages and the King's refusal
+                    to sanction the August Decrees, thousands of market women
+                    marched to Versailles.
+                  </>,
+                  <>
+                    The mob violently breached the palace, forcing Louis XVI and
+                    his family to move to the{" "}
+                    <a href="#" className="font-bold text-[#C44D32]">
+                      Tuileries Palace
+                    </a>{" "}
+                    in Paris.
+                  </>,
+                  <>
+                    The King was now effectively a hostile{" "}
+                    <a
+                      href="#"
+                      className="bg-gray-200 text-black px-1 font-bold"
+                    >
+                      prisoner of the Revolution
+                    </a>{" "}
+                    in his own capital.
+                  </>,
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        weekId: 3,
+        title: "Week 3: Constitutional Monarchy (1790-91)",
+        assignments: [
+          {
+            id: 1,
+            type: "basic",
+            title: "Evaluating Reforms",
+            description: (
+              <>
+                Create a chart of the Assembly's reforms across 4 categories:
+                Economic, Political, Social, and Religious. Label each reform as
+                favoring the Bourgeoisie, the Peasantry, or Both.
+              </>
+            ),
+          },
+          {
+            id: 2,
+            type: "exam",
+            title: "Exam Essay: The Failure of Constitutional Monarchy",
+            description: (
+              <>
+                <b>
+                  "The flight to Varennes was the decisive event in the
+                  destruction of the constitutional monarchy."
+                </b>{" "}
+                Discuss.
+              </>
+            ),
+            link: "https://www.aqa.org.uk/subjects/history/as-and-a-level/history-7041-7042/assessment-resources",
+            linkText: "AQA History Past Papers",
+          },
+        ],
+        periods: [
+          {
+            id: 1,
+            title: "L1: Redefining France",
+            duration: "45 min",
+            objective:
+              "Analyze the structural reforms of the National Constituent Assembly.",
+            slides: [
+              {
+                id: 1,
+                title: "Political and Economic Reforms",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/4/4b/Caricature_on_the_Civil_Constitution_of_the_Clergy.jpg",
+                points: [
+                  <>
+                    The Assembly established 83 roughly equal{" "}
+                    <i>départements</i> to replace the old provincial system,
+                    promoting decentralization.
+                  </>,
+                  <>
+                    To solve the debt, Church lands (<i>biens nationaux</i>)
+                    were nationalized and sold off, backing a new paper currency
+                    called{" "}
+                    <a href="#" className="font-black underline text-[#C44D32]">
+                      assignats
+                    </a>
+                    .
+                  </>,
+                  <>
+                    Economic liberalization abolished internal tariffs and
+                    guilds (Le Chapelier Law), heavily favoring the{" "}
+                    <a
+                      href="#"
+                      className="bg-yellow-200 text-black px-1 font-bold"
+                    >
+                      bourgeoisie
+                    </a>
+                    .
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "Civil Constitution of the Clergy",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/1/1a/Arrestation_de_Louis_XVI_%C3%A0_Varennes_-_Thomas_Falcon_Marshall.jpg",
+                points: [
+                  <>
+                    Passed in July 1790, it totally reorganized the Catholic
+                    Church in France, effectively making priests{" "}
+                    <a href="#" className="font-bold text-[#C44D32]">
+                      state employees
+                    </a>
+                    .
+                  </>,
+                  <>
+                    Required clergy to swear an oath of loyalty to the
+                    constitution. Only about half (the jurors) agreed.
+                  </>,
+                  <>
+                    This profoundly alienated the deeply Catholic peasantry and
+                    structurally{" "}
+                    <a
+                      href="#"
+                      className="bg-gray-200 text-black px-1 font-bold"
+                    >
+                      fractured the revolutionary consensus
+                    </a>{" "}
+                    forever.
+                  </>,
+                ],
+              },
+            ],
+          },
+          {
+            id: 2,
+            title: "L2: The King's Betrayal",
+            duration: "45 min",
+            objective:
+              "Understand how the King's actions eroded support for constitutional monarchy.",
+            slides: [
+              {
+                id: 1,
+                title: "The Flight to Varennes",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/f/fa/Fusillade_du_Champ_de_Mars.jpg",
+                points: [
+                  <>
+                    In June 1791, Louis XVI, unwilling to accept the Civil
+                    Constitution, attempted to flee France in disguise to join
+                    counter-revolutionary forces.
+                  </>,
+                  <>
+                    Recognized and arrested at Varennes, he destroyed the myth
+                    of the{" "}
+                    <a
+                      href="#"
+                      className="underline text-[#C44D32] hover:opacity-80 transition-opacity"
+                    >
+                      benevolent monarch
+                    </a>
+                    .
+                  </>,
+                  <>
+                    He left behind a declaration rejecting the revolution, which
+                    terrified moderates and accelerated the rise of{" "}
+                    <a href="#" className="font-black text-[#1A1A1A]">
+                      Republicanism
+                    </a>
+                    .
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "The Champ de Mars Massacre",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bataille_de_Valmy_1792.jpg",
+                points: [
+                  <>
+                    Following Varennes, radical political clubs (Cordeliers)
+                    organized a massive petition demanding the King's removal.
+                  </>,
+                  <>
+                    On July 17, 1791, the National Guard, led by Lafayette,
+                    opened fire on the unarmed crowd, killing up to 50 people.
+                  </>,
+                  <>
+                    This violence caused a severe{" "}
+                    <a
+                      href="#"
+                      className="bg-yellow-200 text-black px-1 font-bold"
+                    >
+                      split between moderate bourgeois revolutionaries and
+                      Parisian radicals
+                    </a>
+                    .
+                  </>,
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        weekId: 4,
+        title: "Week 4: Fall of Monarchy & Republic (1792-93)",
+        assignments: [
+          {
+            id: 1,
+            type: "basic",
+            title: "Key Figures ID",
+            description: (
+              <>
+                Identify the roles and political beliefs of key factions &
+                figures: the Girondins (Brissot), the Jacobins/Montagnards
+                (Robespierre), the Sans-culottes, and Danton.
+              </>
+            ),
+          },
+          {
+            id: 2,
+            type: "exam",
+            title: "Debate & Essay Structure",
+            description: (
+              <>
+                Outline a balanced essay arguing both sides of:{" "}
+                <b>
+                  "The foreign war was the main reason for the radicalisation of
+                  the revolution between 1792 and 1793."
+                </b>
+              </>
+            ),
+            link: "https://www.ocr.org.uk/qualifications/as-and-a-level/history-a-h105-h505-from-2015/assessment/",
+            linkText: "OCR A-Level Assessment Materials",
+          },
+        ],
+        periods: [
+          {
+            id: 1,
+            title: "L1: War and Radicalization",
+            duration: "45 min",
+            objective:
+              "Trace how the outbreak of war led to the downfall of the monarchy.",
+            slides: [
+              {
+                id: 1,
+                title: "The Outbreak of War",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/4/4c/Jean_Duplessis-Bertaux_-_Prise_du_palais_des_Tuileries_-_1793.jpg",
+                points: [
+                  <>
+                    In April 1792, France aggressively declared war on Austria,
+                    largely driven by the{" "}
+                    <a href="#" className="font-bold">
+                      Brissotins (Girondins)
+                    </a>{" "}
+                    who wanted to spread revolution.
+                  </>,
+                  <>
+                    Initial disastrous defeats caused mass panic and paranoia
+                    about internal traitors, especially pointing at the King and{" "}
+                    <a
+                      href="#"
+                      className="underline decoration-2 text-[#C44D32]"
+                    >
+                      Marie Antoinette
+                    </a>
+                    .
+                  </>,
+                  <>
+                    The <b>Brunswick Manifesto</b> overtly threatened Paris with
+                    total destruction if the King was harmed, spectacularly
+                    inflaming rather than cowing the radical sections.
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "Storming of the Tuileries",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/f/f6/Massacres_de_septembre.jpg",
+                points: [
+                  <>
+                    On August 10, 1792, armed sans-culottes and provincial
+                    fédérés brutally attacked the royal Tuileries palace.
+                  </>,
+                  <>
+                    Hundreds of Swiss Guards were massacred, and the King sought
+                    refuge in the Assembly, marking his{" "}
+                    <a href="#" className="font-bold text-[#C44D32]">
+                      final surrender of authority
+                    </a>
+                    .
+                  </>,
+                  <>
+                    This <i>journée</i> effectively marked the violent{" "}
+                    <a
+                      href="#"
+                      className="bg-yellow-200 text-black px-1 font-bold"
+                    >
+                      downfall of the monarchy
+                    </a>{" "}
+                    and the collapse of the 1791 Constitution.
+                  </>,
+                ],
+              },
+            ],
+          },
+          {
+            id: 2,
+            title: "L2: The Republic and Regicide",
+            duration: "45 min",
+            objective:
+              "Analyze the birth of the Republic and the trial of Louis XVI.",
+            slides: [
+              {
+                id: 1,
+                title: "September Massacres & Convention",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/d/d6/Execution_of_Louis_XVI_%28Georg_Heinrich_Sieveking%29.jpg",
+                points: [
+                  <>
+                    Driven by fear of invading Prussians and "traitors" within,
+                    sans-culottes slaughtered over 1,200 prisoners in Parisian
+                    jails in September 1792.
+                  </>,
+                  <>
+                    The new <b>National Convention</b> met on September 21,
+                    immediately abolishing the monarchy and declaring Year I of
+                    the{" "}
+                    <a href="#" className="font-black underline text-[#1A1A1A]">
+                      French Republic
+                    </a>
+                    .
+                  </>,
+                  <>
+                    The Convention was bitterly divided between moderate
+                    Girondins and radical Jacobins (the Montagnards).
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "The Trial of Citoyen Capet",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/c/ca/Bataille_de_Cholet-Paul-Emile_Boutigny.jpg",
+                points: [
+                  <>
+                    The discovery of the <i>armoire de fer</i> (iron chest)
+                    definitively proved Louis's treasonous correspondence with
+                    foreign enemies.
+                  </>,
+                  <>
+                    Robespierre and the Jacobins argued:{" "}
+                    <a
+                      href="#"
+                      className="italic font-serif text-lg bg-gray-100"
+                    >
+                      "Louis must die so that the country may live."
+                    </a>
+                  </>,
+                  <>
+                    Louis XVI was executed by guillotine on January 21, 1793,
+                    eliminating any chance of compromise and expanding the{" "}
+                    <a href="#" className="font-bold text-[#C44D32]">
+                      War of the First Coalition
+                    </a>
+                    .
+                  </>,
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        weekId: 5,
+        title: "Week 5: The Reign of Terror (1793-94)",
+        assignments: [
+          {
+            id: 1,
+            type: "basic",
+            title: "Laws of the Terror",
+            description: (
+              <>
+                Summarize the intent and impact of the Law of Suspects, the Law
+                of Maximum, and the Law of 22 Prairial in short bullet points.
+              </>
+            ),
+          },
+          {
+            id: 2,
+            type: "exam",
+            title: "Source Evaluation Exercise",
+            description: (
+              <>
+                Evaluate the utility of Robespierre's speech "On Political
+                Morality" to assess the ideological justification of
+                state-sponsored terror.
+              </>
+            ),
+            link: "https://sourcebooks.fordham.edu/mod/robespierre-terror.asp",
+            linkText:
+              "Primary Source: Robespierre's Justification of the Use of Terror",
+          },
+        ],
+        periods: [
+          {
+            id: 1,
+            title: "L1: Crisis and Control",
+            duration: "45 min",
+            objective:
+              "Understand how external war and internal revolt led to emergency government.",
+            slides: [
+              {
+                id: 1,
+                title: "The Nation in Peril",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/1/12/Robespierre.jpg",
+                points: [
+                  <>
+                    In early 1793, France faced invasion from a massive European
+                    coalition and a catastrophic peasant uprising in the{" "}
+                    <a href="#" className="font-bold underline text-[#C44D32]">
+                      Vendée region
+                    </a>{" "}
+                    against conscription.
+                  </>,
+                  <>
+                    Economic issues triggered riots by the <i>enragés</i> in
+                    Paris demanding maximum price caps on bread.
+                  </>,
+                  <>
+                    In June, armed sans-culottes surrounded the Convention,
+                    purging the moderate Girondin deputies and leaving{" "}
+                    <a
+                      href="#"
+                      className="bg-yellow-200 text-black px-1 font-bold"
+                    >
+                      Jacobins
+                    </a>{" "}
+                    in total control.
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "Institutions of the Terror",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/9/91/Guillotine_drawing.jpg",
+                points: [
+                  <>
+                    <b>Committee of Public Safety (CPS):</b> A 12-man emergency
+                    executive dominating the government, led virtually by
+                    Maximilien Robespierre.
+                  </>,
+                  <>
+                    <b>Revolutionary Tribunal:</b> Special courts to rapidly try
+                    huge numbers of political offenders without normal legal
+                    protections.
+                  </>,
+                  <>
+                    <b>Representatives on Mission:</b> Deputies sent to the
+                    provinces with unlimited powers to forcibly crush rebellions
+                    (using mass drownings in Nantes and grape-shot in Lyon).
+                  </>,
+                ],
+              },
+            ],
+          },
+          {
+            id: 2,
+            title: "L2: The Machinery of Terror & Fall",
+            duration: "45 min",
+            objective:
+              "Analyze the ideological justification of terror and its eventual collapse.",
+            slides: [
+              {
+                id: 1,
+                title: "The Great Terror",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/c/cd/Valery_Jacobi._Ninth_Thermidor.jpg",
+                points: [
+                  <>
+                    The brutal <i>Law of Suspects</i> (Sept 1793) allowed arrest
+                    based on mere suspicion of being an "enemy of liberty."
+                  </>,
+                  <>
+                    The extremity peaked with the <i>Law of 22 Prairial</i>{" "}
+                    (June 1794), eliminating defense lawyers and mandating only
+                    two verdicts: acquittal or{" "}
+                    <a
+                      href="#"
+                      className="bg-black text-white px-2 py-0.5 font-black uppercase text-sm"
+                    >
+                      Death
+                    </a>
+                    .
+                  </>,
+                  <>
+                    Around 16,000 were officially guillotined, though total
+                    deaths from the Terror far exceeded 40,000 across France.
+                  </>,
+                ],
+              },
+              {
+                id: 2,
+                title: "Thermidorian Reaction",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/e/e0/Incroyables_et_Merveilleuses.jpg",
+                points: [
+                  <>
+                    Robespierre eliminated rivals on both the left (Hébertists)
+                    and the right (Dantonists), terrifying the remaining
+                    deputies.
+                  </>,
+                  <>
+                    Fearing for their own lives, the Convention violently
+                    overthrew and executed Robespierre on 9 Thermidor (July
+                    1794).
+                  </>,
+                  <>
+                    This{" "}
+                    <a href="#" className="font-bold text-[#C44D32]">
+                      Thermidorian Reaction
+                    </a>{" "}
+                    aggressively dismantled the apparatus of the Terror and
+                    crushed the political power of the sans-culottes.
+                  </>,
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        weekId: 6,
+        title: "Week 6: Directory & Rise of Napoleon",
+        assignments: [
+          {
+            id: 1,
+            type: "basic",
+            title: "Flowchart: Constitution of Year III",
+            description: (
+              <>
+                Draw a diagram illustrating the structure of the Directory
+                (Council of 500, Council of Ancients, the 5 Directors). Annotate
+                its inherent weaknesses that caused political instability.
+              </>
+            ),
+          },
+          {
+            id: 2,
+            type: "exam",
+            title: "Past Paper History Essay",
+            description: (
+              <>
+                <b>
+                  "The rise of Napoleon Bonaparte was due more to the weaknesses
+                  of the Directory than to his own military abilities."
+                </b>{" "}
+                How far do you agree with this statement?
+              </>
+            ),
+            link: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-history-9489/past-papers/",
+            linkText: "Cambridge Exams Portal",
+          },
+        ],
+        periods: [
+          {
+            id: 1,
+            title: "L1: The Directory Regime",
+            duration: "45 min",
+            objective:
+              "Evaluate the conservative attempt to stabilize France after the Terror.",
+            slides: [
+              {
+                id: 1,
+                title: "Constitution of Year III",
+                imagePlaceholder:
+                  "https://upload.wikimedia.org/wikipedia/commons/9/9f/Babeuf.jpg",
+                points: [
+                  <>
+                    Established a two-house legislature to strictly prevent
+                    dictatorship: Council of 500 and Council of Ancients.
+                  </>,
+                  <>
+                    Executive power was deliberately weakened and vested in a
+                    five-man <b>Directory</b>.
+                  </>,
+                  <>
+                    The franchise was heavily restricted exclusively to
+                    propertied men, deeply alienating the poorer classes and
+                    reversing democratic gains.
+                  </>,
+                ],
+              },
